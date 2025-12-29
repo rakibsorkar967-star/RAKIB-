@@ -1,7 +1,7 @@
-<!-- Improved compatibility of back to top link: See: https://github.com/othneildrew/Best-README-Template/pull/73 -->
+https://www.facebook.com/share/1A8h2oFBkS/<<!!-- Improved compatibility of back to top link: See: https://github.com/othneildrew/Best-README-Template/pull/73 -->
 <a name="readme-top"></a>
 
-<!-- PROJECT SHIELDS -->
+<<!!-- PROJECT SHIELDS -->
 [![Contributors][contributors-shield]][contributors-url]
 [![Forks][forks-shield]][forks-url]
 [![Stargazers][stars-shield]][stars-url]
@@ -9,7 +9,7 @@
 [![MIT License][license-shield]][license-url]
 [![Discord][discord-shield]][discord-url]
 
-<!-- PROJECT LOGO -->
+<!<-- PROJECT LOGO -->
 <br />
 <div align="center">
 
@@ -32,7 +32,7 @@
   </p>
 </div>
 
-<!-- ABOUT THE PROJECT -->
+<!- ABOUT THE PROJECT -->
 <a href="https://trendshift.io/repositories/3770" target="_blank"><img src="https://trendshift.io/api/badge/repositories/3770" alt="GreyDGL%2FPentestGPT | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
 
 ---
@@ -84,10 +84,10 @@
 
 
 ### Installation
-
+<!/hack 
 ```bash
-# Clone and build
-git clone --recurse-submodules https://github.com/GreyDGL/PentestGPT.git
+##//came to hack  Clone and build
+gt clone --recurse-submodules https://github.com/GreyDGL/PentestGPT.git
 cd PentestGPT
 make install
 
@@ -125,7 +125,7 @@ See [Benchmark Documentation](benchmark/README.md) for detailed usage.
 ## Usage
 
 ```bash
-# Interactive TUI mode (default)
+##</.com hack Interactive TUI mode (default)
 pentestgpt --target 10.10.11.234
 
 # Non-interactive mode
